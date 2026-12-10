@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Alaa 👋
 
-<!--
-**shalabyalaa144-gif/shalabyalaa144-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Full-Stack Developer from Egypt.
 
-Here are some ideas to get you started:
+I'm learning web development through structured study, hands-on practice, and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+
+- HTML
+- Git and GitHub
+- Linux and the command line
+- Web development fundamentals
+
+## 🎯 My Goal
+
+To become a professional full-stack developer by building strong fundamentals and creating practical, real-world projects.
+
+## 🛠️ Tools I Use
+
+- Visual Studio Code
+- Git and GitHub
+- Ubuntu / WSL
+- The Odin Project
+
+## 📚 My Learning Journey
+
+Currently following The Odin Project and working on improving my programming skills through consistent practice.
+
+## 📂 Projects
+
+I'll add my completed projects here as I build and improve them.
+
+---
+
+Thanks for visiting my profile!
